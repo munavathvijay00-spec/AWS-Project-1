@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.sqlite3*
+.env
+roberta/
+inbox/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# macOS
+.DS_Store

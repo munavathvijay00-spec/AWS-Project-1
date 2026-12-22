@@ -1,0 +1,19 @@
+<!doctype html><html lang=en><meta name=viewport content="width=device-width,initial-scale=1"><meta charset=utf-8><title>PulseLens | Submit feedback</title>
+<style>body{margin:10vh auto;padding:20px;max-width:540px;background:#090b13;color:#eff1ff;font:16px system-ui}form{display:grid;gap:16px}input,textarea,button,select{font:inherit;background:#191c2b;color:inherit;padding:15px;border:1px solid #393752;border-radius:12px}button{background:#bcadff;color:#171329;cursor:pointer}p,small{color:#8de8d0}</style>
+<small>PULSELENS / LOCAL INTAKE</small><h1>Share feedback</h1>
+<form><select name=source aria-label=Source><option>Customer reviews</option><option>Support tickets</option><option>Social media</option></select>
+<input name=product placeholder=Product value=General required maxlength=100>
+<textarea name=text placeholder="What happened?" required maxlength=4000 rows=5></textarea><button>Submit to workspace</button></form><p role=status></p>
+<script>
+const f=document.querySelector('form'),p=document.querySelector('p')
+f.onsubmit=async e=>{
+ e.preventDefault();f.querySelector('button').disabled=true
+ try{
+ const r=await fetch('/api/intake',{method:'POST',body:JSON.stringify(Object.fromEntries(new FormData(f))),headers:{'Content-Type':'application/json'}})
+ const d=await r.json()
+ if(!r.ok)throw Error(d.detail)
+ f.elements.text.value=''
+ p.textContent='Queued as run #'+d.id+'. Watch the workspace for results.'
+ }catch(e){p.textContent=e.message}finally{f.querySelector('button').disabled=false}
+}
+</script></html>

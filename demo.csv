@@ -1,0 +1,421 @@
+source,product,timestamp,text,rating
+Customer reviews,Nova,2026-12-01T10:00:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-01T10:01:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-01T10:02:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-01T10:03:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-01T10:04:00Z,Great design,5
+Customer reviews,Nova,2026-12-01T10:05:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-01T10:06:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-01T10:07:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-01T10:08:00Z,Great design,5
+Customer reviews,Nova,2026-12-01T10:09:00Z,Order received,3
+Social media,Nova,2026-12-01T10:10:00Z,Terrible crashes after the update,1
+Social media,Nova,2026-12-01T10:11:00Z,"Awful login error, broken again",1
+Social media,Nova,2026-12-01T10:12:00Z,Love the quality,5
+Social media,Nova,2026-12-01T10:13:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-01T10:14:00Z,Great design,5
+Social media,Nova,2026-12-01T10:15:00Z,Excellent service,5
+Social media,Nova,2026-12-01T10:16:00Z,Love the quality,5
+Social media,Nova,2026-12-01T10:17:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-01T10:18:00Z,Great design,5
+Social media,Nova,2026-12-01T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-01T10:20:00Z,Terrible crashes after the update,1
+Support tickets,Nova,2026-12-01T10:21:00Z,"Awful login error, broken again",1
+Support tickets,Nova,2026-12-01T10:22:00Z,I hate the slow app,1
+Support tickets,Nova,2026-12-01T10:23:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-01T10:24:00Z,Great design,5
+Support tickets,Nova,2026-12-01T10:25:00Z,Excellent service,5
+Support tickets,Nova,2026-12-01T10:26:00Z,Love the quality,5
+Support tickets,Nova,2026-12-01T10:27:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-01T10:28:00Z,Great design,5
+Support tickets,Nova,2026-12-01T10:29:00Z,Order received,3
+Customer reviews,Nova,2026-12-02T10:00:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-02T10:01:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-02T10:02:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-02T10:03:00Z,Great design,5
+Customer reviews,Nova,2026-12-02T10:04:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-02T10:05:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-02T10:06:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-02T10:07:00Z,Great design,5
+Customer reviews,Nova,2026-12-02T10:08:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-02T10:09:00Z,Order received,3
+Social media,Nova,2026-12-02T10:10:00Z,"Awful login error, broken again",1
+Social media,Nova,2026-12-02T10:11:00Z,I hate the slow app,1
+Social media,Nova,2026-12-02T10:12:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-02T10:13:00Z,Great design,5
+Social media,Nova,2026-12-02T10:14:00Z,Excellent service,5
+Social media,Nova,2026-12-02T10:15:00Z,Love the quality,5
+Social media,Nova,2026-12-02T10:16:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-02T10:17:00Z,Great design,5
+Social media,Nova,2026-12-02T10:18:00Z,Excellent service,5
+Social media,Nova,2026-12-02T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-02T10:20:00Z,"Awful login error, broken again",1
+Support tickets,Nova,2026-12-02T10:21:00Z,I hate the slow app,1
+Support tickets,Nova,2026-12-02T10:22:00Z,Very bad support,1
+Support tickets,Nova,2026-12-02T10:23:00Z,Great design,5
+Support tickets,Nova,2026-12-02T10:24:00Z,Excellent service,5
+Support tickets,Nova,2026-12-02T10:25:00Z,Love the quality,5
+Support tickets,Nova,2026-12-02T10:26:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-02T10:27:00Z,Great design,5
+Support tickets,Nova,2026-12-02T10:28:00Z,Excellent service,5
+Support tickets,Nova,2026-12-02T10:29:00Z,Order received,3
+Customer reviews,Nova,2026-12-03T10:00:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-03T10:01:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-03T10:02:00Z,Great design,5
+Customer reviews,Nova,2026-12-03T10:03:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-03T10:04:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-03T10:05:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-03T10:06:00Z,Great design,5
+Customer reviews,Nova,2026-12-03T10:07:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-03T10:08:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-03T10:09:00Z,Order received,3
+Social media,Nova,2026-12-03T10:10:00Z,I hate the slow app,1
+Social media,Nova,2026-12-03T10:11:00Z,Very bad support,1
+Social media,Nova,2026-12-03T10:12:00Z,Great design,5
+Social media,Nova,2026-12-03T10:13:00Z,Excellent service,5
+Social media,Nova,2026-12-03T10:14:00Z,Love the quality,5
+Social media,Nova,2026-12-03T10:15:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-03T10:16:00Z,Great design,5
+Social media,Nova,2026-12-03T10:17:00Z,Excellent service,5
+Social media,Nova,2026-12-03T10:18:00Z,Love the quality,5
+Social media,Nova,2026-12-03T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-03T10:20:00Z,I hate the slow app,1
+Support tickets,Nova,2026-12-03T10:21:00Z,Very bad support,1
+Support tickets,Nova,2026-12-03T10:22:00Z,Horrible delivery,1
+Support tickets,Nova,2026-12-03T10:23:00Z,Excellent service,5
+Support tickets,Nova,2026-12-03T10:24:00Z,Love the quality,5
+Support tickets,Nova,2026-12-03T10:25:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-03T10:26:00Z,Great design,5
+Support tickets,Nova,2026-12-03T10:27:00Z,Excellent service,5
+Support tickets,Nova,2026-12-03T10:28:00Z,Love the quality,5
+Support tickets,Nova,2026-12-03T10:29:00Z,Order received,3
+Customer reviews,Nova,2026-12-04T10:00:00Z,Very bad support,1
+Customer reviews,Nova,2026-12-04T10:01:00Z,Great design,5
+Customer reviews,Nova,2026-12-04T10:02:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-04T10:03:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-04T10:04:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-04T10:05:00Z,Great design,5
+Customer reviews,Nova,2026-12-04T10:06:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-04T10:07:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-04T10:08:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-04T10:09:00Z,Order received,3
+Social media,Nova,2026-12-04T10:10:00Z,Very bad support,1
+Social media,Nova,2026-12-04T10:11:00Z,Horrible delivery,1
+Social media,Nova,2026-12-04T10:12:00Z,Excellent service,5
+Social media,Nova,2026-12-04T10:13:00Z,Love the quality,5
+Social media,Nova,2026-12-04T10:14:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-04T10:15:00Z,Great design,5
+Social media,Nova,2026-12-04T10:16:00Z,Excellent service,5
+Social media,Nova,2026-12-04T10:17:00Z,Love the quality,5
+Social media,Nova,2026-12-04T10:18:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-04T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-04T10:20:00Z,Very bad support,1
+Support tickets,Nova,2026-12-04T10:21:00Z,Horrible delivery,1
+Support tickets,Nova,2026-12-04T10:22:00Z,Terrible price,1
+Support tickets,Nova,2026-12-04T10:23:00Z,Love the quality,5
+Support tickets,Nova,2026-12-04T10:24:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-04T10:25:00Z,Great design,5
+Support tickets,Nova,2026-12-04T10:26:00Z,Excellent service,5
+Support tickets,Nova,2026-12-04T10:27:00Z,Love the quality,5
+Support tickets,Nova,2026-12-04T10:28:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-04T10:29:00Z,Order received,3
+Customer reviews,Nova,2026-12-05T10:00:00Z,Horrible delivery,1
+Customer reviews,Nova,2026-12-05T10:01:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-05T10:02:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-05T10:03:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-05T10:04:00Z,Great design,5
+Customer reviews,Nova,2026-12-05T10:05:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-05T10:06:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-05T10:07:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-05T10:08:00Z,Great design,5
+Customer reviews,Nova,2026-12-05T10:09:00Z,Order received,3
+Social media,Nova,2026-12-05T10:10:00Z,Horrible delivery,1
+Social media,Nova,2026-12-05T10:11:00Z,Terrible price,1
+Social media,Nova,2026-12-05T10:12:00Z,Love the quality,5
+Social media,Nova,2026-12-05T10:13:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-05T10:14:00Z,Great design,5
+Social media,Nova,2026-12-05T10:15:00Z,Excellent service,5
+Social media,Nova,2026-12-05T10:16:00Z,Love the quality,5
+Social media,Nova,2026-12-05T10:17:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-05T10:18:00Z,Great design,5
+Social media,Nova,2026-12-05T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-05T10:20:00Z,Horrible delivery,1
+Support tickets,Nova,2026-12-05T10:21:00Z,Terrible price,1
+Support tickets,Nova,2026-12-05T10:22:00Z,Terrible crashes after the update,1
+Support tickets,Nova,2026-12-05T10:23:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-05T10:24:00Z,Great design,5
+Support tickets,Nova,2026-12-05T10:25:00Z,Excellent service,5
+Support tickets,Nova,2026-12-05T10:26:00Z,Love the quality,5
+Support tickets,Nova,2026-12-05T10:27:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-05T10:28:00Z,Great design,5
+Support tickets,Nova,2026-12-05T10:29:00Z,Order received,3
+Customer reviews,Nova,2026-12-06T10:00:00Z,Terrible price,1
+Customer reviews,Nova,2026-12-06T10:01:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-06T10:02:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-06T10:03:00Z,Great design,5
+Customer reviews,Nova,2026-12-06T10:04:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-06T10:05:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-06T10:06:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-06T10:07:00Z,Great design,5
+Customer reviews,Nova,2026-12-06T10:08:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-06T10:09:00Z,Order received,3
+Social media,Nova,2026-12-06T10:10:00Z,Terrible price,1
+Social media,Nova,2026-12-06T10:11:00Z,Terrible crashes after the update,1
+Social media,Nova,2026-12-06T10:12:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-06T10:13:00Z,Great design,5
+Social media,Nova,2026-12-06T10:14:00Z,Excellent service,5
+Social media,Nova,2026-12-06T10:15:00Z,Love the quality,5
+Social media,Nova,2026-12-06T10:16:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-06T10:17:00Z,Great design,5
+Social media,Nova,2026-12-06T10:18:00Z,Excellent service,5
+Social media,Nova,2026-12-06T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-06T10:20:00Z,Terrible price,1
+Support tickets,Nova,2026-12-06T10:21:00Z,Terrible crashes after the update,1
+Support tickets,Nova,2026-12-06T10:22:00Z,"Awful login error, broken again",1
+Support tickets,Nova,2026-12-06T10:23:00Z,Great design,5
+Support tickets,Nova,2026-12-06T10:24:00Z,Excellent service,5
+Support tickets,Nova,2026-12-06T10:25:00Z,Love the quality,5
+Support tickets,Nova,2026-12-06T10:26:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-06T10:27:00Z,Great design,5
+Support tickets,Nova,2026-12-06T10:28:00Z,Excellent service,5
+Support tickets,Nova,2026-12-06T10:29:00Z,Order received,3
+Customer reviews,Nova,2026-12-07T10:00:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-07T10:01:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-07T10:02:00Z,Great design,5
+Customer reviews,Nova,2026-12-07T10:03:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-07T10:04:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-07T10:05:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-07T10:06:00Z,Great design,5
+Customer reviews,Nova,2026-12-07T10:07:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-07T10:08:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-07T10:09:00Z,Order received,3
+Social media,Nova,2026-12-07T10:10:00Z,Terrible crashes after the update,1
+Social media,Nova,2026-12-07T10:11:00Z,"Awful login error, broken again",1
+Social media,Nova,2026-12-07T10:12:00Z,Great design,5
+Social media,Nova,2026-12-07T10:13:00Z,Excellent service,5
+Social media,Nova,2026-12-07T10:14:00Z,Love the quality,5
+Social media,Nova,2026-12-07T10:15:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-07T10:16:00Z,Great design,5
+Social media,Nova,2026-12-07T10:17:00Z,Excellent service,5
+Social media,Nova,2026-12-07T10:18:00Z,Love the quality,5
+Social media,Nova,2026-12-07T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-07T10:20:00Z,Terrible crashes after the update,1
+Support tickets,Nova,2026-12-07T10:21:00Z,"Awful login error, broken again",1
+Support tickets,Nova,2026-12-07T10:22:00Z,I hate the slow app,1
+Support tickets,Nova,2026-12-07T10:23:00Z,Excellent service,5
+Support tickets,Nova,2026-12-07T10:24:00Z,Love the quality,5
+Support tickets,Nova,2026-12-07T10:25:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-07T10:26:00Z,Great design,5
+Support tickets,Nova,2026-12-07T10:27:00Z,Excellent service,5
+Support tickets,Nova,2026-12-07T10:28:00Z,Love the quality,5
+Support tickets,Nova,2026-12-07T10:29:00Z,Order received,3
+Customer reviews,Nova,2026-12-08T10:00:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-08T10:01:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-08T10:02:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-08T10:03:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-08T10:04:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-08T10:05:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-08T10:06:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-08T10:07:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-08T10:08:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-08T10:09:00Z,Order received,3
+Social media,Nova,2026-12-08T10:10:00Z,"Awful login error, broken again",1
+Social media,Nova,2026-12-08T10:11:00Z,I hate the slow app,1
+Social media,Nova,2026-12-08T10:12:00Z,Very bad support,1
+Social media,Nova,2026-12-08T10:13:00Z,Love the quality,5
+Social media,Nova,2026-12-08T10:14:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-08T10:15:00Z,Great design,5
+Social media,Nova,2026-12-08T10:16:00Z,Excellent service,5
+Social media,Nova,2026-12-08T10:17:00Z,Love the quality,5
+Social media,Nova,2026-12-08T10:18:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-08T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-08T10:20:00Z,"Awful login error, broken again",1
+Support tickets,Nova,2026-12-08T10:21:00Z,I hate the slow app,1
+Support tickets,Nova,2026-12-08T10:22:00Z,Very bad support,1
+Support tickets,Nova,2026-12-08T10:23:00Z,Love the quality,5
+Support tickets,Nova,2026-12-08T10:24:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-08T10:25:00Z,Great design,5
+Support tickets,Nova,2026-12-08T10:26:00Z,Excellent service,5
+Support tickets,Nova,2026-12-08T10:27:00Z,Love the quality,5
+Support tickets,Nova,2026-12-08T10:28:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-08T10:29:00Z,Order received,3
+Customer reviews,Nova,2026-12-09T10:00:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-09T10:01:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-09T10:02:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-09T10:03:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-09T10:04:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-09T10:05:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-09T10:06:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-09T10:07:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-09T10:08:00Z,Great design,5
+Customer reviews,Nova,2026-12-09T10:09:00Z,Order received,3
+Social media,Nova,2026-12-09T10:10:00Z,I hate the slow app,1
+Social media,Nova,2026-12-09T10:11:00Z,Very bad support,1
+Social media,Nova,2026-12-09T10:12:00Z,Horrible delivery,1
+Social media,Nova,2026-12-09T10:13:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-09T10:14:00Z,Great design,5
+Social media,Nova,2026-12-09T10:15:00Z,Excellent service,5
+Social media,Nova,2026-12-09T10:16:00Z,Love the quality,5
+Social media,Nova,2026-12-09T10:17:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-09T10:18:00Z,Great design,5
+Social media,Nova,2026-12-09T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-09T10:20:00Z,I hate the slow app,1
+Support tickets,Nova,2026-12-09T10:21:00Z,Very bad support,1
+Support tickets,Nova,2026-12-09T10:22:00Z,Horrible delivery,1
+Support tickets,Nova,2026-12-09T10:23:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-09T10:24:00Z,Great design,5
+Support tickets,Nova,2026-12-09T10:25:00Z,Excellent service,5
+Support tickets,Nova,2026-12-09T10:26:00Z,Love the quality,5
+Support tickets,Nova,2026-12-09T10:27:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-09T10:28:00Z,Great design,5
+Support tickets,Nova,2026-12-09T10:29:00Z,Order received,3
+Customer reviews,Nova,2026-12-10T10:00:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-10T10:01:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-10T10:02:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-10T10:03:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-10T10:04:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-10T10:05:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-10T10:06:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-10T10:07:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-10T10:08:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-10T10:09:00Z,Order received,3
+Social media,Nova,2026-12-10T10:10:00Z,Very bad support,1
+Social media,Nova,2026-12-10T10:11:00Z,Horrible delivery,1
+Social media,Nova,2026-12-10T10:12:00Z,Terrible price,1
+Social media,Nova,2026-12-10T10:13:00Z,Great design,5
+Social media,Nova,2026-12-10T10:14:00Z,Excellent service,5
+Social media,Nova,2026-12-10T10:15:00Z,Love the quality,5
+Social media,Nova,2026-12-10T10:16:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-10T10:17:00Z,Great design,5
+Social media,Nova,2026-12-10T10:18:00Z,Excellent service,5
+Social media,Nova,2026-12-10T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-10T10:20:00Z,Very bad support,1
+Support tickets,Nova,2026-12-10T10:21:00Z,Horrible delivery,1
+Support tickets,Nova,2026-12-10T10:22:00Z,Terrible price,1
+Support tickets,Nova,2026-12-10T10:23:00Z,Great design,5
+Support tickets,Nova,2026-12-10T10:24:00Z,Excellent service,5
+Support tickets,Nova,2026-12-10T10:25:00Z,Love the quality,5
+Support tickets,Nova,2026-12-10T10:26:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-10T10:27:00Z,Great design,5
+Support tickets,Nova,2026-12-10T10:28:00Z,Excellent service,5
+Support tickets,Nova,2026-12-10T10:29:00Z,Order received,3
+Customer reviews,Nova,2026-12-11T10:00:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-11T10:01:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-11T10:02:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-11T10:03:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-11T10:04:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-11T10:05:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-11T10:06:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-11T10:07:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-11T10:08:00Z,Love the quality,5
+Customer reviews,Nova,2026-12-11T10:09:00Z,Order received,3
+Social media,Nova,2026-12-11T10:10:00Z,Horrible delivery,1
+Social media,Nova,2026-12-11T10:11:00Z,Terrible price,1
+Social media,Nova,2026-12-11T10:12:00Z,Terrible crashes after the update,1
+Social media,Nova,2026-12-11T10:13:00Z,Excellent service,5
+Social media,Nova,2026-12-11T10:14:00Z,Love the quality,5
+Social media,Nova,2026-12-11T10:15:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-11T10:16:00Z,Great design,5
+Social media,Nova,2026-12-11T10:17:00Z,Excellent service,5
+Social media,Nova,2026-12-11T10:18:00Z,Love the quality,5
+Social media,Nova,2026-12-11T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-11T10:20:00Z,Horrible delivery,1
+Support tickets,Nova,2026-12-11T10:21:00Z,Terrible price,1
+Support tickets,Nova,2026-12-11T10:22:00Z,Terrible crashes after the update,1
+Support tickets,Nova,2026-12-11T10:23:00Z,Excellent service,5
+Support tickets,Nova,2026-12-11T10:24:00Z,Love the quality,5
+Support tickets,Nova,2026-12-11T10:25:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-11T10:26:00Z,Great design,5
+Support tickets,Nova,2026-12-11T10:27:00Z,Excellent service,5
+Support tickets,Nova,2026-12-11T10:28:00Z,Love the quality,5
+Support tickets,Nova,2026-12-11T10:29:00Z,Order received,3
+Customer reviews,Nova,2026-12-12T10:00:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-12T10:01:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-12T10:02:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-12T10:03:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-12T10:04:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-12T10:05:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-12T10:06:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-12T10:07:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-12T10:08:00Z,"Fast delivery, fantastic!",5
+Customer reviews,Nova,2026-12-12T10:09:00Z,Order received,3
+Social media,Nova,2026-12-12T10:10:00Z,Terrible price,1
+Social media,Nova,2026-12-12T10:11:00Z,Terrible crashes after the update,1
+Social media,Nova,2026-12-12T10:12:00Z,"Awful login error, broken again",1
+Social media,Nova,2026-12-12T10:13:00Z,Love the quality,5
+Social media,Nova,2026-12-12T10:14:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-12T10:15:00Z,Great design,5
+Social media,Nova,2026-12-12T10:16:00Z,Excellent service,5
+Social media,Nova,2026-12-12T10:17:00Z,Love the quality,5
+Social media,Nova,2026-12-12T10:18:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-12T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-12T10:20:00Z,Terrible price,1
+Support tickets,Nova,2026-12-12T10:21:00Z,Terrible crashes after the update,1
+Support tickets,Nova,2026-12-12T10:22:00Z,"Awful login error, broken again",1
+Support tickets,Nova,2026-12-12T10:23:00Z,Love the quality,5
+Support tickets,Nova,2026-12-12T10:24:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-12T10:25:00Z,Great design,5
+Support tickets,Nova,2026-12-12T10:26:00Z,Excellent service,5
+Support tickets,Nova,2026-12-12T10:27:00Z,Love the quality,5
+Support tickets,Nova,2026-12-12T10:28:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-12T10:29:00Z,Order received,3
+Customer reviews,Nova,2026-12-13T10:00:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-13T10:01:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-13T10:02:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-13T10:03:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-13T10:04:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-13T10:05:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-13T10:06:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-13T10:07:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-13T10:08:00Z,Great design,5
+Customer reviews,Nova,2026-12-13T10:09:00Z,Order received,3
+Social media,Nova,2026-12-13T10:10:00Z,Terrible crashes after the update,1
+Social media,Nova,2026-12-13T10:11:00Z,"Awful login error, broken again",1
+Social media,Nova,2026-12-13T10:12:00Z,I hate the slow app,1
+Social media,Nova,2026-12-13T10:13:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-13T10:14:00Z,Great design,5
+Social media,Nova,2026-12-13T10:15:00Z,Excellent service,5
+Social media,Nova,2026-12-13T10:16:00Z,Love the quality,5
+Social media,Nova,2026-12-13T10:17:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-13T10:18:00Z,Great design,5
+Social media,Nova,2026-12-13T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-13T10:20:00Z,Terrible crashes after the update,1
+Support tickets,Nova,2026-12-13T10:21:00Z,"Awful login error, broken again",1
+Support tickets,Nova,2026-12-13T10:22:00Z,I hate the slow app,1
+Support tickets,Nova,2026-12-13T10:23:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-13T10:24:00Z,Great design,5
+Support tickets,Nova,2026-12-13T10:25:00Z,Excellent service,5
+Support tickets,Nova,2026-12-13T10:26:00Z,Love the quality,5
+Support tickets,Nova,2026-12-13T10:27:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-13T10:28:00Z,Great design,5
+Support tickets,Nova,2026-12-13T10:29:00Z,Order received,3
+Customer reviews,Nova,2026-12-14T10:00:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-14T10:01:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-14T10:02:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-14T10:03:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-14T10:04:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-14T10:05:00Z,Terrible crashes after the update,1
+Customer reviews,Nova,2026-12-14T10:06:00Z,"Awful login error, broken again",1
+Customer reviews,Nova,2026-12-14T10:07:00Z,I hate the slow app,1
+Customer reviews,Nova,2026-12-14T10:08:00Z,Excellent service,5
+Customer reviews,Nova,2026-12-14T10:09:00Z,Order received,3
+Social media,Nova,2026-12-14T10:10:00Z,"Awful login error, broken again",1
+Social media,Nova,2026-12-14T10:11:00Z,I hate the slow app,1
+Social media,Nova,2026-12-14T10:12:00Z,Very bad support,1
+Social media,Nova,2026-12-14T10:13:00Z,Great design,5
+Social media,Nova,2026-12-14T10:14:00Z,Excellent service,5
+Social media,Nova,2026-12-14T10:15:00Z,Love the quality,5
+Social media,Nova,2026-12-14T10:16:00Z,"Fast delivery, fantastic!",5
+Social media,Nova,2026-12-14T10:17:00Z,Great design,5
+Social media,Nova,2026-12-14T10:18:00Z,Excellent service,5
+Social media,Nova,2026-12-14T10:19:00Z,Order received,3
+Support tickets,Nova,2026-12-14T10:20:00Z,"Awful login error, broken again",1
+Support tickets,Nova,2026-12-14T10:21:00Z,I hate the slow app,1
+Support tickets,Nova,2026-12-14T10:22:00Z,Very bad support,1
+Support tickets,Nova,2026-12-14T10:23:00Z,Great design,5
+Support tickets,Nova,2026-12-14T10:24:00Z,Excellent service,5
+Support tickets,Nova,2026-12-14T10:25:00Z,Love the quality,5
+Support tickets,Nova,2026-12-14T10:26:00Z,"Fast delivery, fantastic!",5
+Support tickets,Nova,2026-12-14T10:27:00Z,Great design,5
+Support tickets,Nova,2026-12-14T10:28:00Z,Excellent service,5
+Support tickets,Nova,2026-12-14T10:29:00Z,Order received,3

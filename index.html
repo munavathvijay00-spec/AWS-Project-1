@@ -1,0 +1,262 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PulseLens • Feedback intelligence</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a1220;color:#ebf3ff;font:15px/1.5 system-ui}main{max-width:1150px;margin:auto;padding:24px}header,.flex,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #27354b;padding-bottom:22px}strong{font-size:22px;margin-right:auto;letter-spacing:-1px}em,.Positive{color:#54e3c4;font-style:normal}.Negative,#message{color:#ffab82}button,input,select,textarea,.btn{max-width:100%;font:inherit;color:inherit;border:1px solid #344661;background:#152338;border-radius:8px;padding:8px 13px;color-scheme:dark}button,.btn{cursor:pointer}button:hover,.btn:hover{border-color:#54e3c4}button:disabled{opacity:.4}.active{background:#54e3c4;color:#081627;font-weight:650}h1{font-size:clamp(26px,4vw,38px);letter-spacing:-1.5px;margin:22px 0 0}h2{font-size:17px;margin:0 0 12px}small,p,summary{color:#a1b3cd}p{margin:5px 0 18px}section,dialog{background:#111e31;border:1px solid #263850;border-radius:14px;padding:20px;margin-top:16px;min-width:0;color:inherit}dialog{margin:auto;width:420px}dialog::backdrop{background:#030914bf}form{display:grid;gap:12px}.grid{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}.two{grid-template-columns:1.4fr 1fr}b{display:block;font-size:27px;margin-top:6px}svg{width:100%;display:block}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:10px 5px;border-bottom:1px solid #263850;font-size:14px;overflow-wrap:anywhere}th{color:#a1b3cd;font-weight:500}article{padding:14px 0;border-bottom:1px solid #263850;overflow-wrap:anywhere}summary{cursor:pointer}#message:empty{display:none}#message{margin-top:12px}nav{margin:12px 0}.grow{flex:1}#note{border-left:3px solid #ffab82;padding-left:14px} @media(max-width:780px){main{padding:14px}.grid{grid-template-columns:1fr 1fr;gap:8px}.two{display:block}section{padding:12px}b{font-size:22px}header{gap:7px}strong{width:100%}input{min-width:0}}
+
+#signals{background:linear-gradient(125deg,#11273a,#101b2f)}
+#signals article{border-left:3px solid #ffab82;border-bottom:none;padding:8px 14px;margin:15px 0;background:#09142170}
+#signals article p{margin:5px 0}
+.chip{display:inline-block;font-size:13px;padding:5px 10px;border-radius:8px;background:#203449;margin:3px}
+.check{font-size:12px;margin:6px 0;padding:5px 10px}
+@media print{body,section,#signals{background:white;color:black}p,small,th,em{color:#334}button,nav,details,.btn,#explorer,#message{display:none}section{break-inside:avoid}.chip{background:#eee}.grid{display:block}svg{max-width:500px}svg text{fill:black}}
+
+[hidden]{display:none!important}
+#flow{background:linear-gradient(120deg,#12263b,#101d30);border-color:#285263}
+#flow a{color:#54e3c4}#flow .grid div{background:#091727;padding:14px;border-radius:10px;overflow-wrap:anywhere}
+#flow small{display:block;margin-top:5px}
+#preview{border:1px solid #43897e;padding:16px;margin:15px 0;border-radius:10px;overflow-wrap:anywhere}
+#flow details{margin:14px 0}#history{max-height:260px;overflow:auto}
+@media print{#flow{display:none}}
+</style>
+<link rel="stylesheet" href="/studio.css">
+<div id="rail"><strong><svg viewBox="0 0 32 32" width="32"><circle cx="16" cy="16" r="13" stroke="#b9aaff" stroke-width="4" fill="none"/><path d="M1 17H9L13 9L18 23L22 15H31" stroke="#77f3df" fill="none" stroke-width="3"/></svg>PulseLens</strong><small>WORKSPACE</small><div id="menu"></div><footer><em>●</em> Local workspace<br><small>SQLite　 /　 V9</small></footer></div>
+<main><header><strong id="where">Overview</strong><button id="demo" hidden>Explore demo</button><button id="add">+ Feedback</button><label class="btn active">Quick import<input type=file accept=".csv,.xlsx" id="file" hidden></label></header>
+<div id="message" role="status"></div>
+<section id="live"><div class="flex"><strong class="grow" id="health">Connecting…</strong><a href="/submit" target="_blank" rel="noopener">Open feedback form ↗</a><button onclick="go('Imports')">Manage feeds</button></div><div id="feeds"></div><div id="stream"></div><div id="scope"></div></section>
+<style>
+#live{margin:0 0 16px;padding:16px 20px;border-color:#28514d}
+#health{font-size:15px;letter-spacing:0;color:#77e4c6}
+#live article{padding:9px 0}#live small{display:block;margin-top:5px}
+#live summary{margin-top:9px;color:#bfb7ff}
+#live button{padding:6px 10px}
+@media print{#live{display:none}}
+</style>
+<div id="welcome"><div id="sky"><div id="stars"></div><div id="planet"></div></div><div class="copy"><small id="origin">CUSTOMER INTELLIGENCE</small><h1>Feedback overview</h1><div id="period"></div><nav id="intro"><button class="active" onclick="go('Imports')">Connect a source →</button><button onclick="save('demo')">Explore sample data</button></nav></div></div>
+<div id="empty"><h2>Start with your feedback</h2><p>Import a spreadsheet, connect a public feed or test a single review.</p><div class="choices"><button onclick="el('file').click()"><em>01　↗</em><b>Upload a file</b>Preview CSV or Excel data</button><button onclick="go('Imports')"><em>02　↗</em><b>Connect a feed</b>GitHub issues or App Store reviews</button><button onclick="go('NLP lab')"><em>03　↗</em><b>Try the NLP lab</b>Inspect a prediction in real time</button></div></div>
+<section id="lab">
+<div class="flex"><h2 class="grow">NLP lab</h2><em id="modelState">Connecting to local backend…</em></div>
+<p id="connection"></p>
+<div class="flex"><input id="probe" class="grow" maxlength="4000" aria-label="Review text" value="My parcel never arrived" placeholder="Enter an English review"><button class="active" id="predict">Analyze text</button></div>
+<div id="result" aria-live="polite"></div>
+<small>Local analysis only · No record saved. Use Imports to save a batch.</small>
+</section><div id="studioRoot"></div><section id="flow">
+<div class="flex"><h2 class="grow">Import log</h2><button id="sync">Refresh</button><a href="/template.csv">CSV template</a></div>
+<p id="hint">Start with a file or run the isolated demo.</p>
+<div hidden class="grid">
+<div><em>01 · Collect</em><small id="collect">CSV, XLSX or API</small></div>
+<div><em>02 · Validate</em><small id="quality">Check fields and duplicates</small></div>
+<div><em>03 · Classify</em><small id="labels">English sentiment and topics</small></div>
+<div><em>04 · Compare</em><small id="compare">Two adjacent periods</small></div></div>
+<div id="preview" hidden></div>
+<nav><button id="choose" class="active">Preview a file</button><button id="sample">Run synthetic demo</button><button id="view" hidden>View analysis ↓</button></nav>
+<details><summary>Import history · latest 20 attempts</summary><div id="history"></div></details>
+<details><summary>Set up automated imports on macOS</summary><p>In a second Terminal, run <code>cd ~/Downloads/PulseLens &amp;&amp; .venv/bin/python watch.py</code> from your project location. Drop completed CSV or XLSX files into the new inbox folder. The worker moves them to processed or rejected. Refresh to see new results.</p></details>
+</section><div id="dashboard">
+<nav><select aria-label="Source" id="source"></select><select aria-label="Product" id="product"></select><select aria-label="Window" id="days"><option value="7">7 vs 7 days</option><option value="14">14 vs 14 days</option><option value="30">30 vs 30 days</option></select><label>Ending <input type=date id="end"></label><button id="latest">Latest</button></nav>
+<details><summary>Import format and alert rules</summary><p>Use UTF-8 CSV or XLSX with source, text and timestamp columns. Optional columns are product and rating (1–5). Use ISO dates or timestamps. Dates are grouped in UTC. Maximum 5 MB and 5,000 rows. Imports always go to your workspace.</p><p>Alerts compare negative shares using a two-sided Fisher test at p &lt; 0.05 with at least 30 records per period and a change of at least 10 percentage points. High starts at +20 points. Topics use keyword matches. English sentiment uses the configured local engine.</p></details>
+<div id="cards" class="grid"></div>
+<section id="note"></section>
+<div class="grid two"><section><h2>Daily negative share</h2><div id="chart"></div><small>Violet · previous period　 /　 Apricot · current period Gaps mean no feedback.</small></section><section><h2>Negative share by source</h2><div id="channels"></div></section></div>
+<section id="signals"><div class="flex"><h2 class="grow">Complaint intelligence</h2><button id="export">CSV report</button><button onclick="window.print()">Print / PDF</button></div><div id="analysis"></div></section>
+<section><h2>Topic breakdown</h2><div id="topics"></div></section>
+<section id="explorer"><h2>Feedback explorer</h2><nav><input id="q" class="grow" placeholder="Search both periods" aria-label="Search"><select id="topic" aria-label="Topic"></select></nav><div id="items"></div><nav><button id="back">Previous</button><small id="page"></small><button id="next">Next</button></nav></section>
+</div><dialog><form><h2>Add feedback to your workspace</h2><input name="source" placeholder="Source" required maxlength="80"><input name="product" value="General" required aria-label="Product"><label>Date (UTC) <input name="timestamp" type=date required></label><textarea name="text" required maxlength="4000" placeholder="Feedback in English"></textarea><button class="active">Save feedback</button><button type=button id="cancel">Cancel</button></form></dialog></main>
+<script>
+const el=id=>document.getElementById(id),val=id=>el(id).value,esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const paths=['M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z','M4 4h16v12H9l-5 5z M8 8h8M8 12h5','M2 12h5l3-8 4 16 3-8h5','M4 15v5h16v-5 M12 16V3 M7 8l5-5 5 5','M3 12a9 9 0 1 0 2-6L3 8M3 3v5h5M12 7v5l4 2','M5 16h14l-2-4V9a5 5 0 0 0-10 0v3z M10 20h4']
+const pages=['Overview','Feedback','NLP lab','Imports','Run history','Alerts']
+el('menu').innerHTML=pages.map((n,i)=>'<button><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[i]+'"/></svg>'+n+'</button>').join('')
+let screenName='Overview'
+function flag(f){
+ if(!f||!f.evidence)return ''
+ return '<span class="chip '+(['High','Critical'].includes(f.severity)?'Negative':'')+'">Estimated '+esc(f.severity)+' · '+esc(f.category)+' · “'+esc(f.evidence)+'”</span>'
+}
+function go(name){
+ screenName=name
+ document.body.dataset.page=name
+ el('where').textContent=name
+ Array.from(el('menu').children).forEach((b,i)=>b.classList.toggle('selected',pages[i]===name))
+ window.dispatchEvent(new CustomEvent('panel',{detail:name==='Imports'?'Pipeline':name}))
+ window.scrollTo(0,0)
+}
+Array.from(el('menu').children).forEach((b,i)=>b.onclick=()=>go(pages[i]))
+el('stars').innerHTML=Array.from({length:170},(_,i)=>'<i style="left:'+((i*73.34)%100)+'%;top:'+((i*i*7.31)%100)+'%;opacity:'+(.18+i%7*.1)+'"></i>').join('')
+go('Overview')
+let demo=false,page=0,seq=0,pinned=false,lastSeen=-1
+function followWorkspace(){demo=false;pinned=false;reset()}
+async function livePoll(){
+ try{
+ const d=await api('live')
+ el('health').textContent=(d.worker?'● Worker online':'Worker unavailable')+' · '+d.pending+' pending · '+d.feeds.length+' scheduled · '+d.last_minute+' new in 60s'
+ el('feeds').innerHTML=d.feeds.map((f,i)=>'<article><div class="flex"><span class="grow">'+esc(f.kind)+' / '+esc(f.target)+' · '+esc(f.status)+'</span><button data-sync="'+i+'">Sync now</button></div><small>Last start '+esc(f.checked||'—')+' UTC · '+(f.received??'—')+' fetched · '+(f.added??(f.status==='complete'?0:'—'))+' new · Next check in '+Math.max(0,Math.ceil(f.due-d.now))+'s</small>'+(f.error?'<span class="Negative">'+esc(f.error)+'</span>':'')+'</article>').join('')||'<small>No scheduled feeds. Open Imports and start live sync, or submit feedback from the form.</small>'
+ el('feeds').onclick=async e=>{
+ const f=d.feeds[e.target.dataset.sync];if(!f)return
+ try{await api('sync?'+new URLSearchParams({kind:f.kind,target:f.target}),{method:'POST'});e.target.textContent='Requested'}catch(err){el('message').textContent=err.message}}
+ const id=d.recent[0]?.id||0
+ if(id!==lastSeen){
+ const open=el('stream').querySelector('details')?.open
+ el('stream').innerHTML=d.recent.length?'<details '+(open?'open':'')+'><summary>Latest workspace arrival · #'+id+' · '+esc(d.recent[0].source)+' · '+esc(d.recent[0].label)+'</summary>'+d.recent.map(r=>'<article>#'+r.id+' · '+esc(r.source)+' · '+esc(r.product)+' · '+esc(r.label)+'<small>'+esc(r.text)+'</small></article>').join('')+'</details>':''
+ if(lastSeen>=0&&!demo){if(!pinned)el('end').value='';await load()}
+ lastSeen=id
+ }
+ el('scope').innerHTML=demo||pinned||val('source')||val('product')?'<small>Report is '+(demo?'showing demo data':'filtered')+'. <button onclick="followWorkspace();go(&quot;Overview&quot;)">Follow all live data</button></small>':''
+ }catch(err){el('health').textContent='Connection interrupted · retrying';el('feeds').textContent=err.message}
+ setTimeout(livePoll,2000)
+}
+async function api(path,opt){
+ const r=await fetch('/api/'+path,opt),data=await r.json()
+ if(!r.ok)throw Error(typeof data.detail==='string'?data.detail:'Check the input values')
+ return data
+}
+function options(id,names,title){
+ const s=el(id),old=s.value
+ s.replaceChildren(new Option(title,''),...names.map(n=>new Option(n,n)))
+ if(names.includes(old))s.value=old
+}
+const pct=(x,n)=>n?(100*x/n).toFixed(1)+'%':'—',diff=x=>x==null?'—':(x>0?'+':'')+x+' pp'
+function table(rows){
+ return '<table><tr><th>Group</th><th>Now (n)</th><th>Neg. %</th><th>Change</th></tr>'+rows.map(r=>'<tr><td>'+esc(r.name)+'</td><td>'+r.current+'</td><td>'+pct(r.negative,r.current)+'</td><td>'+diff(r.change)+'</td></tr>').join('')+'</table>'
+}
+async function load(){
+ const token=++seq
+ const params=new URLSearchParams({demo,page,deep:true})
+ for(const id of ['source','product','days','end','q','topic'])if(val(id))params.set(id,val(id))
+ const d=await api('report?'+params)
+ if(token!==seq)return
+ options('source',d.available,'All sources');options('product',d.products,'All products');options('topic',d.topics.map(t=>t.name),'All topics')
+ const runs=await api('runs?demo='+demo)
+ if(token!==seq)return
+ pipeline(d,runs)
+ renderInsights(d)
+ const s=d.summary
+ el('demo').textContent=demo?'Return to workspace':'Explore demo'
+ el('end').value=d.end
+ el('empty').hidden=!!d.available.length
+ el('intro').hidden=!!d.available.length
+ el('origin').textContent=demo?'SYNTHETIC DEMO':'CUSTOMER INTELLIGENCE'
+ el('period').textContent=!d.available.length?'Discover sentiment shifts across your customer channels.':(demo?'Synthetic demo':'Your workspace')+' · '+d.mid+' through '+d.end+' UTC · Previous period starts '+d.start
+ el('cards').innerHTML=[['Reviews',s.current,'Previous · '+s.previous],['Negative share',pct(s.negative,s.current),s.negative+' negative reviews'],['Sentiment drift',diff(s.change),'Change in negative share'],['Alert level',s.status,s.p==null?'30+ per period required':'Fisher p = '+s.p.toPrecision(2)]].map(([k,v,h],i)=>'<section><small>'+k+'</small><b class="'+(i===3&&s.status==='High'?'Negative':'')+'">'+v+'</b><small>'+h+'</small></section>').join('')
+ const sorted=d.topics.sort((a,b)=>(b.negative-b.before)-(a.negative-a.before)),top=sorted[0]
+ el('note').textContent=!d.available.length?'Import a CSV or Excel file, add feedback, or explore 420 synthetic reviews.':('Negative reviews moved from '+s.before+' of '+s.previous+' to '+s.negative+' of '+s.current+'. '+(s.p==null?'More observations needed. ':'Fisher p = '+s.p.toPrecision(3)+'. ')+(top&&top.negative>top.before?'Largest increase in negative count: '+top.name+' (+'+(top.negative-top.before)+'). Filter the explorer to inspect those reviews.':''))
+ el('channels').innerHTML=d.sources.map(r=>'<div class="channel"><div class="flex"><span class="grow">'+esc(r.name)+'</span>'+pct(r.negative,r.current)+'</div><div class="track"><div style="width:'+(100*r.negative/(r.current||1))+'%"></div></div><small>'+r.current+' reviews · '+diff(r.change)+'</small></div>').join('');el('topics').innerHTML=table(sorted)
+ const n=2*Number(val('days')),w=530/n
+ let svg='<svg viewBox="0 0 590 216" role="img" aria-label="Daily negative percentages">'
+ for(const y of [0,50,100])svg+='<text x="0" y="'+(185-y*1.6)+'" fill="#9cb0cb" font-size="13">'+y+'%</text><path stroke="#304159" d="M45 '+(180-y*1.6)+'h535"/>'
+ for(let i=0;i<n;i++){
+ const date=new Date(Date.parse(d.start)+86400000*i).toISOString().slice(0,10)
+ let total=0,neg=0
+ for(const r of d.series)if(r.day===date){total+=r.n;if(r.label==='Negative')neg+=r.n}
+ if(total){let h=Math.max(2,160*neg/total);svg+='<rect x="'+(46+i*w)+'" y="'+(180-h)+'" width="'+w*.8+'" height="'+h+'" rx="2" fill="'+(i<n/2?'#9989ff':'#ffab82')+'"><title>'+date+' · '+neg+'/'+total+' negative</title></rect>'}
+ }
+ el('chart').innerHTML=svg+'<text x="46" y="205" fill="#a1b3cd">'+d.start+'</text><text x="575" text-anchor="end" y="205" fill="#a1b3cd">'+d.end+'</text></svg>'
+ reviewTexts=Object.fromEntries(d.feedback.map(r=>[r.id,r.text]))
+ el('items').innerHTML=d.feedback.map(r=>'<article><small>'+esc(r.timestamp.slice(0,10))+' · '+esc(r.source)+' · '+esc(r.product)+' · '+r.topic+' · <span class="'+r.label+'">'+r.label+'</span></small><br>'+esc(r.text)+'<br>'+flag(r.triage)+ (r.emotion?'<span class="chip">Emotion · '+esc(r.emotion)+'</span>':'')+Object.entries(r.aspects).map(([k,v])=>'<span class="chip '+v+'">'+esc(k)+' · '+v+'</span>').join('')+' <button class="check" data-review="'+r.id+'">Inspect NLP</button></article>').join('')||'No matching feedback'
+ el('page').textContent='Page '+(page+1);el('back').disabled=!page;el('next').disabled=!d.more
+}
+api('nlp').then(r=>{
+ el('modelState').textContent=r.engine==='hybrid'?'Local · VADER + TF-IDF classifier':r.engine+' · '+(r.weights?'weights present':'weights missing')
+ el('connection').textContent='GitHub · '+(r.github?'token configured (unverified)':'public access')+'   /   App Store · public feed   /   RoBERTa · '+(r.weights?'installed':'optional, not installed')
+}).catch(e=>el('modelState').textContent=e.message)
+el('predict').onclick=async()=>{
+ const text=val('probe').trim()
+ if(!text)return
+ el('predict').disabled=true
+ el('result').textContent='Analyzing…'
+ try{
+ const r=await api('nlp',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text})})
+ el('result').innerHTML='<article><strong class="'+esc(r.label)+'">'+esc(r.label)+'</strong> · '+esc(r.decision||r.engine)+' · score '+r.score+flag(r.triage)+
+ '<p>Tokens · '+esc(r.tokens.join(' / '))+'</p>'+Object.entries(r.aspects).map(([k,v])=>'<span class="chip">'+esc(k)+' · '+esc(v)+'</span>').join('')+
+ (r.probabilities?'<p>VADER '+r.vader+' · Classifier estimates (90 authored examples, uncalibrated)</p>'+Object.entries(r.probabilities).map(([k,v])=>'<div class="flex"><span>'+esc(k)+'</span><progress class="grow" max="1" value="'+v+'"></progress>'+Math.round(v*100)+'%</div>').join(''):'')+'</article>'
+ }catch(e){el('result').textContent=e.message}
+ finally{el('predict').disabled=false}
+}
+el('items').onclick=e=>{
+ const b=e.target.closest('[data-review]')
+ if(!b)return
+ el('probe').value=reviewTexts[b.dataset.review]
+ el('predict').click()
+ go('NLP lab')
+}
+let reviewTexts={}
+function renderInsights(d){
+ const a=d.insights
+ const flagged=a.aspects.filter(t=>t.rising)
+ const capped=a.sizes[0]<d.summary.previous||a.sizes[1]<d.summary.current
+ el('analysis').innerHTML='<p>'+ (capped?'Latest 1,000 per period at most · ':'')+a.sizes.join(' previous / ')+' current reviews. Each review can mention multiple aspects.</p>'+
+ (flagged.length?flagged.map(t=>'<article><strong class="Negative">'+esc(t.name)+' · '+diff(t.delta)+'</strong><p>'+t.previous+' → '+t.current+' negative mentions · adjusted p = '+t.adjusted_p.toPrecision(3)+'</p>'+esc(t.action)+'<p>“'+esc(t.evidence.text)+'”</p><small>Review #'+t.evidence.id+' · '+esc(t.evidence.source)+' · '+t.evidence.date+'</small></article>').join(''):'<p>'+ (Math.min(...a.sizes)<30?'At least 30 reviews per period are required.':'No aspect passed the rising complaint threshold.')+'</p>')+
+ '<h2>Recurring terms in current negative reviews</h2>'+
+ (a.themes.map(t=>'<span class="chip">'+esc(t.words.join(' · '))+' <em>× '+t.count+'</em></span>').join('')||'<small>Too few recurring terms to group.</small>')+
+ '<table><tr><th>Aspect</th><th>Prior −</th><th>Now −</th><th>Now +</th><th>Δ share −</th></tr>'+a.aspects.map(t=>'<tr><td>'+esc(t.name)+'</td><td>'+t.previous+'</td><td>'+t.current+'</td><td>'+t.positive+'</td><td>'+diff(t.delta)+'</td></tr>').join('')+'</table><small>− negative mentions, + positive mentions. Changes use all reviews in each analyzed period. A rising flag needs at least five current complaints, a 5 point rise and adjusted p below 0.05.</small>'
+ const rows=[['Period start','Current start','End','Group','Name','Previous N','Current N','Prior negative','Current negative','Change pp','Status']]
+ for(const [group,data] of [['Summary',[d.summary]],['Source',d.sources],['Topic',d.topics]]){
+ for(const r of data)rows.push([d.start,d.mid,d.end,group,r.name||'All',r.previous,r.current,r.before,r.negative,r.change,r.status])
+ }
+ for(const t of a.aspects)rows.push([d.start,d.mid,d.end,'Aspect',t.name,...a.sizes,t.previous,t.current,t.delta,t.rising?'Rising':''])
+ el('export').onclick=()=>{
+ const quote=v=>'"'+(typeof v==='string'&&/^\s*[=+@-]/.test(v)?"'":'')+String(v??'').replaceAll('"','""')+'"'
+ const url=URL.createObjectURL(new Blob([rows.map(row=>row.map(quote).join(',')).join('\r\n')],{type:'text/csv'}))
+ const link=document.createElement('a');link.href=url;link.download='PulseLens-'+d.end+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
+ }
+}
+function refresh(reset=true){if(reset)page=0;load().catch(e=>el('message').textContent=e.message)}
+async function openReport(job){pinned=false;
+ if(!el('preview').hidden)el('discard')?.click()
+ demo=job.kind==='demo'
+ el('message').textContent=''
+ for(const id of ['source','product','end','topic','q'])el(id).value=''
+ el('days').value='7'
+ page=0
+ await load()
+ if(['apple','github','comments','hn'].includes(job.kind)){el('product').value=job.target;await load()}
+ go('Overview')
+}
+function reset(){pinned=false;for(const id of ['source','product','end','topic','q'])el(id).value='';refresh()}
+async function save(path,body,headers={}){
+ try{const data=await api(path,{method:'POST',body,headers});go('Overview');demo=path==='demo';el('message').textContent=data.inserted+' added · '+data.duplicates+' duplicates skipped';reset()}
+ catch(e){el('message').textContent=e.message}
+}
+el('demo').onclick=()=>{go('Overview');if(!el('preview').hidden)return;if(demo){demo=false;el('message').textContent='';reset()}else save('demo')}
+
+const describe=r=>Object.entries(r).map(([name,n])=>name+' '+n).join(' · ')
+function pipeline(d,runs){
+ const r=runs.find(run=>!run.error),s=d.summary
+ el('dashboard').hidden=!d.available.length
+ el('view').hidden=!d.available.length
+ el('sample').hidden=true;el('demo').hidden=!demo
+ el('hint').textContent=(demo?'Synthetic demo · ':'Workspace · ')+(r?'Last saved batch. Comparison uses dashboard filters.':d.available.length?'Existing records available. New imports will appear here.':'Use Imports for the full workflow or Quick import for a preview.')
+ el('collect').textContent=r?r.total+' rows · '+Object.keys(r.sources).length+' sources':'Waiting for input'
+ el('quality').textContent=r?r.inserted+' saved · '+r.duplicates+' duplicates':'No batch yet'
+ el('labels').textContent=r?describe(r.labels):'Awaiting feedback'
+ el('compare').textContent=s.previous+' previous / '+s.current+' current · '+s.status
+ el('history').innerHTML=runs.map(x=>'<article>#'+x.id+' · '+esc(x.created)+' UTC · '+esc(x.origin)+'<small>'+ (x.error?'Rejected · '+esc(x.error):x.inserted+' saved · '+x.duplicates+' duplicates · '+esc(describe(x.sources)))+'</small></article>').join('')||'No runs yet'
+}
+el('choose').onclick=()=>el('file').click()
+el('sync').onclick=()=>refresh()
+el('sample').onclick=()=>el('demo').click()
+el('view').onclick=()=>go('Overview')
+el('file').onchange=async e=>{
+ const f=e.target.files[0];e.target.value=''
+ if(!f)return
+ if(demo){demo=false;reset()}
+ go('Imports');const box=el('preview'),url='import?kind='+encodeURIComponent(f.name.split('.').pop().toLowerCase())
+ box.hidden=false;box.textContent='Validating and classifying '+f.name
+ el('file').disabled=true
+ try{
+ const r=await api(url+'&preview=true',{method:'POST',body:f})
+ box.innerHTML='<em>Workspace preview · '+esc(f.name)+'</em><p>'+r.first+' to '+r.last+' · '+esc(describe(r.sources))+'</p>'+r.inserted+' new · '+r.duplicates+' duplicates · '+esc(describe(r.labels))+'<nav><button class="active" id="commit">Save to workspace</button><button id="discard">Cancel</button></nav>'
+ box.scrollIntoView({block:'center'});el('discard').onclick=()=>{box.hidden=true;el('file').disabled=false}
+ el('commit').onclick=async()=>{box.textContent='Saving…';await save(url,f);box.hidden=true;el('file').disabled=false;refresh()}
+ }catch(err){box.textContent='Rejected · '+err.message+' · No reviews saved.';el('file').disabled=false;refresh()}
+}
+const dialog=document.querySelector('dialog'),form=document.querySelector('form')
+el('add').onclick=()=>{form.elements.timestamp.value=new Date().toISOString().slice(0,10);dialog.showModal()}
+el('cancel').onclick=()=>dialog.close()
+form.onsubmit=e=>{e.preventDefault();dialog.close();save('feedback',JSON.stringify(Object.fromEntries(new FormData(form))),{'Content-Type':'application/json'})}
+for(const id of ['source','product','days','end'])el(id).onchange=()=>{pinned=id==='end'&&!!val('end');if(!pinned)el('end').value='';el('topic').value='';refresh()}
+el('latest').onclick=()=>{pinned=false;el('end').value='';el('topic').value='';refresh()}
+el('topic').onchange=()=>refresh()
+let timer
+el('q').oninput=()=>{clearTimeout(timer);timer=setTimeout(refresh,250)}
+el('next').onclick=()=>{page++;refresh(false)}
+el('back').onclick=()=>{page--;refresh(false)}
+load().catch(e=>el("message").textContent=e.message).finally(livePoll)
+</script><script src="/studio.js"></script></html>
