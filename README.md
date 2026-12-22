@@ -40,3 +40,11 @@ Drift compares the latest two adjacent seven-day windows across workspace data o
 
 ## Data
 Single-user, one Uvicorn worker, localhost only. No authentication, encryption or automatic retention limit. Use sanitized inputs. Files and text may persist in pulse.sqlite3 including archives, rejected data and job metadata. Use a fresh folder to avoid mixing versions of synthetic data. Preserve older folders. Reimport real exports through Imports for full results.
+FastAPI Swagger UI
+Open API documentationView and test available backend endpoints.
+
+Live ingestion status
+Open live ingestion APIInspect worker status, scheduled feeds and recent records.
+
+Pipeline execution details
+Open pipeline APIInspect ingestion jobs, their stages, alerts and feed schedules.
