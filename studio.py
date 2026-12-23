@@ -131,7 +131,7 @@ def install(m):
                 steps=json.loads(r['steps']) if r else []
                 feeds.append(dict(f,status=r['status'] if r else 'waiting',checked=r['created'] if r else None,
                     error=next((s['error'] for s in steps if 'error' in s),None),
-                    added=next((s['rows'] for s in steps if s['name']=='SQLite database'),None),
+                    added=next((s.get('rows') for s in steps if s['name']=='SQLite database'),None),
                     received=steps[0].get('rows') if steps else None))
             return dict(last_minute=c.execute('select count(*) from arrivals where at>=?',(time.time()-60,)).fetchone()[0],recent=recent,feeds=feeds,worker=time.time()-heartbeat[0]<15,
                         now=time.time(),pending=c.execute("select count(*) from jobs where status in ('running','queued')").fetchone()[0])

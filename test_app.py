@@ -4,6 +4,8 @@ from openpyxl import Workbook
 from fastapi.testclient import TestClient
 temp=tempfile.TemporaryDirectory()
 os.environ['PULSE_DB']=temp.name+'/test.db'
+if os.environ.get("PULSE_DYNAMO_TABLE") and not getattr(__import__("sys"), "_pulse_mock", False):
+    raise RuntimeError("Unset PULSE_DYNAMO_TABLE before testing or run verify_dynamo.py")
 import main
 client=TestClient(main.app)
 item=dict(text='Terrible delivery',timestamp='2026-12-01T01:00:00+01:00',source='Survey')

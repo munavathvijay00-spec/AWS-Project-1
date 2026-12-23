@@ -8,5 +8,7 @@ if [ ! -x .venv/bin/python ]; then
     python3.12 -m venv .venv
   fi
 fi
-.venv/bin/python -m pip install -r requirements.txt
+requirements=requirements.txt
+if [ -n "${PULSE_DYNAMO_TABLE:-}" ]; then requirements=requirements-aws.txt; fi
+.venv/bin/python -m pip install -r "$requirements"
 exec .venv/bin/python -m uvicorn main:app --port 8000

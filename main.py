@@ -25,7 +25,15 @@ async def same_origin(request, call_next):
         return JSONResponse({"detail":"Use the local dashboard"},403)
     return await call_next(request)
 
+store = None
+if os.getenv("PULSE_DYNAMO_TABLE"):
+    import boto3
+    from dynamo_store import Store
+    store = Store(boto3.resource("dynamodb").Table(os.environ["PULSE_DYNAMO_TABLE"]))
+
 def connect():
+    if store is not None:
+        return store.connect()
     db = sqlite3.connect(DB,timeout=8)
     db.row_factory = sqlite3.Row
     return db
@@ -243,6 +251,8 @@ def second_opinion(record_id:int,demo:bool=False):
 from studio import install
 import sys
 install(sys.modules[__name__])
+if store is not None:
+    store.restore()
 
 @app.get('/example.csv')
 def example():
