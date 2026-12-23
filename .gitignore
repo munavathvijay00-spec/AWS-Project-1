@@ -1,9 +1,8 @@
+# Python
 .venv/
+venv/
 __pycache__/
-*.sqlite3*
-.env
-roberta/
-inbox/
+*.py[cod]
 
 # Secrets
 .env
@@ -12,17 +11,14 @@ inbox/
 *.pem
 *.key
 
-# Python
-.venv/
-venv/
-__pycache__/
-*.pyc
-
-# Local databases and logs
+# Database
 *.db
 *.sqlite
-*.sqlite3
+*.sqlite3*
 *.log
 
-# macOS
+# Generated files
+roberta/
+inbox/
+node_modules/
 .DS_Store

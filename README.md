@@ -1,10 +1,25 @@
 # PulseLens V9
-Stop the old server before upgrading. From the extracted directory run bash upgrade-v6.sh with the existing installation folder as its argument. It backs up replaced files and the default SQLite database. Restart from that existing directory with bash start.sh. A fresh install can use bash start.sh immediately.
+
+## AWS EC2 Deployment
+
+Requirements: Python 3.12, Git and pip.
+
+### Installation
+
+    git clone --depth 1 https://github.com/munavathvijay00-spec/AWS-Project-1.git
+    cd AWS-Project-1
+    bash start.sh
+
+The application runs on localhost port 8000.
+
+SQLite initializes automatically.
+Keep port 8000 private until authentication is implemented.
+
+## Application Features
 
 GitHub issues and comments (including PR comments) and Hacker News keyword search scan up to three 100-item pages per check, stopping after a page overlaps previously saved IDs. App Store uses one page. Large gaps can miss records. IDs are scoped by connector and target. First observed text wins. Edits to known IDs are skipped. Existing records from before V9 have no IDs until first matched by content. Identical text from the same source and timestamp can still collapse. Public source access depends on availability and rate limits. Set 5 minutes or longer for multiple feeds and monitor errors. No automatic subscriptions.
 
 The live counter tracks actual new non-demo SQLite inserts over the past minute starting after upgrade. Issue flags are English pattern estimates with evidence, independent of sentiment. Review before acting. NLP uses cleaned text for Studio imports while original text remains searchable. Old records gain display flags without rescoring sentiment. Only new high/critical Studio or intake records trigger severity notifications. Quick import uses the legacy route. External tests used controlled responses.
-For existing Mac installs stop the old server. From the extracted V8 folder run bash upgrade-v6.sh "$HOME/Downloads/PulseLens-V6" (or pass your actual V7 directory). Then run bash start.sh inside the upgraded folder. New installations can run bash start.sh directly in V8. Keep one server running and the computer awake.
 
 Open http://127.0.0.1:8000 in one tab and http://127.0.0.1:8000/submit in another. Use the workspace, not the isolated sample. Submit real feedback and watch the arrival number and report refresh. POST /api/intake accepts a JSON object with source and text plus optional product, rating and ISO timestamp. It returns a queue ID. Submissions without a timestamp get the current UTC time. Use a stable timestamp on retries for deduplication.
 
@@ -19,7 +34,7 @@ Hybrid mode combines VADER with TF-IDF unigram and bigram features and logistic 
 Optional settings: copy .env.example to .env and set GITHUB_TOKEN only for GitHub issue requests. Use a read-only public repository token. Never share the file. The local model and Apple public feed need no credentials. No LLM API is used. To activate transformer inference after the first installation, stop the server, run bash enable-model.sh and restart bash start.sh. Requires internet, PyTorch and Hugging Face weights. The installer tests inference before switching the configuration. Revert by setting PULSE_NLP=hybrid in .env. No real token or transformer download was tested in the build environment. Model validation and public-feed availability are separate from local app tests.
 
 
-On Mac extract the archive, open Terminal in its folder and run bash start.sh. Uses pyenv Python 3.12.5 or python3.12. Open http://127.0.0.1:8000 after startup. Windows users with the Python launcher can run run.bat. Stop any earlier server first. No Node build is required. To modify the compiled React UI edit studio.jsx and theme.css and run bash build.sh. The fixed graph uses React and SVG. Run .venv/bin/python -m unittest -v to test. A simulated offline error is expected in the retry test.
+On Mac extract the archive, open Terminal in its folder and run bash start.sh. Uses pyenv Python 3.12.5 or python3.12. Open http://127.0.0.1:8000 after startup.  Stop any earlier server first. No Node build is required. To modify the compiled React UI edit studio.jsx and theme.css and run bash build.sh. The fixed graph uses React and SVG. Run .venv/bin/python -m unittest -v to test. A simulated offline error is expected in the retry test.
 
 ## Walkthrough
 1. Choose Synthetic demo and Run pipeline. It reads example.csv in an isolated demo partition. Do not manually upload example.csv unless you intend to populate the real workspace.
