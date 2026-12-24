@@ -34,3 +34,7 @@ The head item holds a revision and a manifest. Each changed SQL table is seriali
 A failed write or stale revision stops database access until restart. Check the last operation after restarting. Interrupted writes or failed cleanup can leave unreferenced blocks. Keep the table private and account for sensitive imported data in backups and orphaned blocks.
 
 Every change rewrites the affected logical tables, including jobs during progress updates. Large histories and uploads can increase memory, latency and AWS costs substantially. This design is unsuitable for high traffic or large datasets. Use a dedicated test table to measure before deployment.
+
+## Optional SNS email alerts
+
+SNS is optional. When PULSE_SNS_TOPIC_ARN is unset, alerts stay in the dashboard. To email alert recipients, create a Standard SNS topic named PulseLensAlerts in ap-south-1, subscribe email endpoints, and have each recipient confirm the subscription. Set PULSE_SNS_TOPIC_ARN to that topic's ARN. Add sns:Publish on that exact topic ARN to the EC2 role policy. New high/critical or drift alerts are sent once per alert job. Delivery failures are logged while the dashboard alert remains available. SNS email subscriptions require confirmation and AWS charges may apply.

@@ -253,3 +253,23 @@ class TestAPI(unittest.TestCase):
         self.assertEqual(studio.normalize('comments','a/b',[dict(body='Hello',id=1,created_at='2026-01-01')])[0]['external'],1)
         self.assertEqual(studio.normalize('hn','app',{'hits':[dict(comment_text='Hello',created_at='2026-01-01',objectID='42')]})[0]['external'],'42')
         self.assertEqual(triage.assess('No data loss. ```crash```')['severity'],'Unrated')
+
+
+class TestSNS(unittest.TestCase):
+    def test_sns_notification_is_optional_and_publishes(self):
+        from unittest.mock import patch, Mock
+        from notifications import publish_alert
+        with patch.dict(os.environ, {}, clear=False):
+            os.environ.pop('PULSE_SNS_TOPIC_ARN', None)
+            with patch('notifications.boto3.client') as client:
+                self.assertFalse(publish_alert(12, 'test alert'))
+                client.assert_not_called()
+        with patch.dict(os.environ, {'PULSE_SNS_TOPIC_ARN':
+                'arn:aws:sns:ap-south-1:317211995080:PulseLensAlerts'}):
+            sns=Mock()
+            with patch('notifications.boto3.client',return_value=sns):
+                self.assertTrue(publish_alert(12,'test alert'))
+            sns.publish.assert_called_once_with(
+                TopicArn='arn:aws:sns:ap-south-1:317211995080:PulseLensAlerts',
+                Subject='PulseLens alert',
+                Message='PulseLens created alert for job 12.\n\ntest alert')

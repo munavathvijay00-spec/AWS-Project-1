@@ -368,8 +368,15 @@ def install(m):
                     action=f"{t or k} · {len(urgent)} potential high/critical issues. Review "+', '.join(sorted({x['category'] for x in urgent}))+'. '+(action if notify else '')
                 notify=(notify or bool(urgent)) and count>0
                 if notify:
+                    summary='Drift: '+status+' · '+action
                     with db() as c:
-                        c.execute('insert or ignore into notices(job,summary) values(?,?)',(j,'Drift: '+status+' · '+action))
+                        created=c.execute('insert or ignore into notices(job,summary) values(?,?)',(j,summary)).rowcount
+                    if created:
+                        try:
+                            from notifications import publish_alert
+                            publish_alert(j,summary)
+                        except Exception as exc:
+                            logging.warning('SNS alert delivery failed for job %s (%s)',j,type(exc).__name__)
                 s.update(rows=int(notify),action=action if notify else 'No warning triggered')
             with stage('Analytics dashboard') as s:
                 s.update(rows=d['summary']['current'],sources=len(d['sources']),topics=len(d['topics']),end=str(d['end']))
